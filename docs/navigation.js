@@ -117,7 +117,7 @@ export const navigation = [
             {
                 title: 'Key Value Store',
                 href: '/docs/advanced-guide/key-value-store',
-                desc: "Explore how to implement and manage a key-value store in your GoFr application for fast and efficient data retrieval. Supports BadgerDB, NATS-KV, and DynamoDB."
+                desc: "Explore how to implement and manage a key-value store in your GoFr application for fast and efficient data retrieval."
             },
             {
                 title: 'Dealing with SQL',
@@ -160,9 +160,9 @@ export const navigation = [
                 desc: "Discover GoFr auto-enables pprof profiling by leveraging its built-in configurations."
             },
             {
-                title: 'Adding Synchronous Startup Hooks',
-                href: '/docs/advanced-guide/startup-hooks',
-                desc: "Learn how to seed a database, warm up a cache, or perform other critical setup procedures, synchronously before starting your application."
+                title: 'OIDC Authentication',
+                href: '/docs/advanced-guide/oidc-authentication',
+                desc: 'Learn how to integrate OpenID Connect (OIDC) authentication using GoFR. Covers setup, configuration, and usage for secure authentication flows.'
             }
         ],
     },
@@ -195,11 +195,6 @@ export const navigation = [
                 desc: "Learn how to connect to and interact with CockroachDB in GoFr."
             },
             {
-                title: "Couchbase",
-                href: "/docs/datasources/couchbase",
-                desc: "Learn how to connect to and interact with couchbase database in GoFr."
-            },
-            {
                 title: "DGraph",
                 href: "/docs/datasources/dgraph",
                 desc: "Learn how to connect to and interact with dgraph database in GoFr."
@@ -213,11 +208,6 @@ export const navigation = [
                 title: "OpenTSDB",
                 href: "/docs/datasources/opentsdb",
                 desc: "Learn how to connect to and interact with opentsdb database in GoFr."
-            },
-            {
-                title: "OracleDB",
-                href: "/docs/datasources/oracle",
-                desc: "Learn how to connect to and interact with oracle database in GoFr."
             },
             {
                 title: "ScyllaDB",
@@ -238,11 +228,6 @@ export const navigation = [
                 title: "Elasticsearch",
                 href: "/docs/datasources/elasticsearch",
                 desc: "Learn how to connect to and interact with elasticsearch in GoFr."
-            },
-            {
-                title: "InfluxDB",
-                href: "/docs/datasources/influxdb",
-                desc: "Learn how to connect to and interact with influxdb in GoFr."
             },
         ],
     },
